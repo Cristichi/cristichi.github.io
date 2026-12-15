@@ -1,0 +1,28 @@
+body {
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(to bottom, #000000, #150047);
+  color: aliceblue;
+}
+
+.together, .together > * {
+  margin: 0;
+  text-align: center;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  flex-basis: 100%;
+  flex: 1;
+}
